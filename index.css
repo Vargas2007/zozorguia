@@ -1,0 +1,104 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0e6d2;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1200px;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #d2b48c; 
+            color: #333;
+            padding: 20px 0;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .header p {
+            color: #333;
+            text-decoration: none;
+        }
+
+        .header nav {
+
+            text-align: end;
+        }
+
+        .header nav a {
+            color: #333;
+            text-decoration: none;
+            padding: 0 15px;
+        }
+
+        .main-content {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 0;
+        }
+
+        .main-column {
+            width: 65%;
+        }
+
+        .sidebar {
+            width: 30%;
+            background-color: #e6d8c2;
+            padding: 20px;
+        }
+
+        .article {
+            background-color: #e6d8c2;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background-color: #d2b48c;
+            color: #333;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 0.8em;
+        }
+
+        .pictures-friends {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .my-pictures, .my-friends {
+            width: 48%; 
+            background-color: #e6d8c2;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        .my-pictures img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .my-friends ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .my-friends li {
+            margin-bottom: 5px;
+        }
